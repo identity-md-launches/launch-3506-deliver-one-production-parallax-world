@@ -1,0 +1,3 @@
+# Deliver the task's production assets despite the checkout's local artifact exclusion.
+!artifacts/
+!artifacts/**

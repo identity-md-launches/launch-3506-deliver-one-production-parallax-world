@@ -1,0 +1,236 @@
+{
+  "status": "pass",
+  "atlas": {
+    "width": 960,
+    "height": 384,
+    "format": "PNG RGBA8",
+    "cells": 9
+  },
+  "cells": [
+    {
+      "world": "Lily Marsh",
+      "layer": "far",
+      "horizontalBoundaryExact": true,
+      "alphaValues": [
+        255
+      ],
+      "groundCheck": "pass"
+    },
+    {
+      "world": "Lily Marsh",
+      "layer": "mid",
+      "horizontalBoundaryExact": true,
+      "alphaValues": [
+        0,
+        255
+      ],
+      "groundCheck": "pass"
+    },
+    {
+      "world": "Lily Marsh",
+      "layer": "near",
+      "horizontalBoundaryExact": true,
+      "alphaValues": [
+        0,
+        255
+      ],
+      "groundCheck": "pass"
+    },
+    {
+      "world": "Neon Rooftops",
+      "layer": "far",
+      "horizontalBoundaryExact": true,
+      "alphaValues": [
+        255
+      ],
+      "groundCheck": "pass"
+    },
+    {
+      "world": "Neon Rooftops",
+      "layer": "mid",
+      "horizontalBoundaryExact": true,
+      "alphaValues": [
+        0,
+        255
+      ],
+      "groundCheck": "pass"
+    },
+    {
+      "world": "Neon Rooftops",
+      "layer": "near",
+      "horizontalBoundaryExact": true,
+      "alphaValues": [
+        0,
+        255
+      ],
+      "groundCheck": "pass"
+    },
+    {
+      "world": "Ruined Observatory",
+      "layer": "far",
+      "horizontalBoundaryExact": true,
+      "alphaValues": [
+        255
+      ],
+      "groundCheck": "pass"
+    },
+    {
+      "world": "Ruined Observatory",
+      "layer": "mid",
+      "horizontalBoundaryExact": true,
+      "alphaValues": [
+        0,
+        255
+      ],
+      "groundCheck": "pass"
+    },
+    {
+      "world": "Ruined Observatory",
+      "layer": "near",
+      "horizontalBoundaryExact": true,
+      "alphaValues": [
+        0,
+        255
+      ],
+      "groundCheck": "pass"
+    }
+  ],
+  "svgEqualsPng": true,
+  "previews": {
+    "width": 1920,
+    "height": 1152,
+    "format": "PNG RGBA8",
+    "nearestNeighborScale": 3,
+    "repeatCount": 2
+  },
+  "referenceHashVerified": true,
+  "contrast": {
+    "method": "WCAG relative luminance of solid proxy fills versus union of all opaque layer colors in each vertical band; conservative across horizontal phases; not sprite recognition certification",
+    "proxyColors": {
+      "frogGreen": "#79df62",
+      "hazardGold": "#ffd05a",
+      "hazardViolet": "#ad79ff"
+    },
+    "worlds": [
+      {
+        "world": "Lily Marsh",
+        "bands": {
+          "lowerPlayArea": {
+            "yInclusive": [
+              80,
+              103
+            ],
+            "minimumContrast": {
+              "frogGreen": 6.155,
+              "hazardGold": 7.076,
+              "hazardViolet": 3.413
+            }
+          },
+          "jumpCorridor": {
+            "yInclusive": [
+              64,
+              103
+            ],
+            "minimumContrast": {
+              "frogGreen": 6.155,
+              "hazardGold": 7.076,
+              "hazardViolet": 3.413
+            }
+          },
+          "wholeCell": {
+            "yInclusive": [
+              0,
+              127
+            ],
+            "minimumContrast": {
+              "frogGreen": 1.847,
+              "hazardGold": 2.124,
+              "hazardViolet": 1.024
+            }
+          }
+        }
+      },
+      {
+        "world": "Neon Rooftops",
+        "bands": {
+          "lowerPlayArea": {
+            "yInclusive": [
+              80,
+              103
+            ],
+            "minimumContrast": {
+              "frogGreen": 6.176,
+              "hazardGold": 7.101,
+              "hazardViolet": 3.425
+            }
+          },
+          "jumpCorridor": {
+            "yInclusive": [
+              64,
+              103
+            ],
+            "minimumContrast": {
+              "frogGreen": 6.176,
+              "hazardGold": 7.101,
+              "hazardViolet": 3.425
+            }
+          },
+          "wholeCell": {
+            "yInclusive": [
+              0,
+              127
+            ],
+            "minimumContrast": {
+              "frogGreen": 2.316,
+              "hazardGold": 2.662,
+              "hazardViolet": 1.284
+            }
+          }
+        }
+      },
+      {
+        "world": "Ruined Observatory",
+        "bands": {
+          "lowerPlayArea": {
+            "yInclusive": [
+              80,
+              103
+            ],
+            "minimumContrast": {
+              "frogGreen": 6.212,
+              "hazardGold": 7.141,
+              "hazardViolet": 3.444
+            }
+          },
+          "jumpCorridor": {
+            "yInclusive": [
+              64,
+              103
+            ],
+            "minimumContrast": {
+              "frogGreen": 6.212,
+              "hazardGold": 7.141,
+              "hazardViolet": 3.444
+            }
+          },
+          "wholeCell": {
+            "yInclusive": [
+              0,
+              127
+            ],
+            "minimumContrast": {
+              "frogGreen": 1.708,
+              "hazardGold": 1.964,
+              "hazardViolet": 1.056
+            }
+          }
+        }
+      }
+    ]
+  },
+  "limitations": [
+    "Real game sprites and animation were not provided; runtime readability and transitions need game-owner visual review.",
+    "Boundary equality and a repeated composite do not certify every possible scrolling appearance.",
+    "Whole-cell contrast includes bright moons; lower gameplay area is intentionally darker."
+  ]
+}

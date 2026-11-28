@@ -1,0 +1,146 @@
+{
+  "schemaVersion": 1,
+  "atlas": "backgrounds.png",
+  "width": 960,
+  "height": 384,
+  "format": "PNG RGBA8",
+  "cellWidth": 320,
+  "cellHeight": 128,
+  "groundY": 104,
+  "coordinates": "top-left; rectangles use exclusive right and bottom",
+  "sampling": "nearest; no mipmaps; extrude tiles if packing elsewhere",
+  "transition": {
+    "type": "visual-only",
+    "physicsChanges": false,
+    "policy": "blend corresponding layers of adjacent worlds; retain scroll phase and groundY; distances are suggestions, not collision triggers"
+  },
+  "scroll": "screenX = worldX - cameraX * parallax; wrap each 320px cell independently",
+  "worlds": [
+    {
+      "name": "Lily Marsh",
+      "suggestedStartMeters": 0,
+      "layers": [
+        {
+          "id": "far",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 320,
+            "height": 128
+          },
+          "parallax": 0.12,
+          "alpha": "opaque",
+          "repeatX": true
+        },
+        {
+          "id": "mid",
+          "rect": {
+            "x": 320,
+            "y": 0,
+            "width": 320,
+            "height": 128
+          },
+          "parallax": 0.38,
+          "alpha": "binary transparent",
+          "repeatX": true
+        },
+        {
+          "id": "near",
+          "rect": {
+            "x": 640,
+            "y": 0,
+            "width": 320,
+            "height": 128
+          },
+          "parallax": 0.72,
+          "alpha": "binary transparent",
+          "repeatX": true
+        }
+      ]
+    },
+    {
+      "name": "Neon Rooftops",
+      "suggestedStartMeters": 400,
+      "layers": [
+        {
+          "id": "far",
+          "rect": {
+            "x": 0,
+            "y": 128,
+            "width": 320,
+            "height": 128
+          },
+          "parallax": 0.12,
+          "alpha": "opaque",
+          "repeatX": true
+        },
+        {
+          "id": "mid",
+          "rect": {
+            "x": 320,
+            "y": 128,
+            "width": 320,
+            "height": 128
+          },
+          "parallax": 0.38,
+          "alpha": "binary transparent",
+          "repeatX": true
+        },
+        {
+          "id": "near",
+          "rect": {
+            "x": 640,
+            "y": 128,
+            "width": 320,
+            "height": 128
+          },
+          "parallax": 0.72,
+          "alpha": "binary transparent",
+          "repeatX": true
+        }
+      ]
+    },
+    {
+      "name": "Ruined Observatory",
+      "suggestedStartMeters": 1000,
+      "layers": [
+        {
+          "id": "far",
+          "rect": {
+            "x": 0,
+            "y": 256,
+            "width": 320,
+            "height": 128
+          },
+          "parallax": 0.12,
+          "alpha": "opaque",
+          "repeatX": true
+        },
+        {
+          "id": "mid",
+          "rect": {
+            "x": 320,
+            "y": 256,
+            "width": 320,
+            "height": 128
+          },
+          "parallax": 0.38,
+          "alpha": "binary transparent",
+          "repeatX": true
+        },
+        {
+          "id": "near",
+          "rect": {
+            "x": 640,
+            "y": 256,
+            "width": 320,
+            "height": 128
+          },
+          "parallax": 0.72,
+          "alpha": "binary transparent",
+          "repeatX": true
+        }
+      ]
+    }
+  ]
+}
